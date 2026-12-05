@@ -1,30 +1,30 @@
-# PegWatch — 20261204T213545Z
+# PegWatch — 20261205T022406Z
 
-**Séance US :** closed  |  **tokens chiffrés :** 14/14  |  **écart médian :** 0.139%
-**Blue chips (peg serré) :** 12  |  **pegs cassés (>3%) :** 0  |  **pricing peu liquide :** 0  |  **dérive hors-séance :** 0
-**Plus gros premium :** MSTRx +0.52%  |  **plus gros discount :** CRCLx -0.93%
+**Séance US :** closed  |  **tokens chiffrés :** 14/14  |  **écart médian :** 0.915%
+**Blue chips (peg serré) :** 2  |  **pegs cassés (>3%) :** 4  |  **pricing peu liquide :** 0  |  **dérive hors-séance :** 7
+**Plus gros premium :** AAPLx +0.53%  |  **plus gros discount :** MSTRx -6.33%
 
 ## Premium / discount (on-chain DEX vs prix de référence)
 
 | token | sous-jacent | NAV | on-chain | écart | conf | tier | flags |
 |---|---|---:|---:|---:|---:|---|---|
-| CRCLx | CRCL | 44.7 | 44.2835 | -0.93% | 0.999 | mid | — |
-| MSTRx | MSTR | 64.4 | 64.7357 | +0.52% | 0.99 | mid | — |
-| NVDAx | NVDA | 138.81 | 138.4108 | -0.29% | 0.999 | blue_chip | — |
-| COINx | COIN | 91.32 | 91.1325 | -0.20% | 0.999 | blue_chip | — |
-| METAx | META | 625.7 | 626.8568 | +0.18% | 0.999 | blue_chip | — |
-| SPCXx | SPCX | 132.01 | 131.7923 | -0.17% | 0.999 | blue_chip | — |
-| MSFTx | MSFT | 450 | 450.6702 | +0.15% | 0.99 | blue_chip | — |
-| AMZNx | AMZN | 254.52 | 254.1908 | -0.13% | 0.999 | blue_chip | — |
-| SPYx | SPY | 728.08 | 727.1648 | -0.13% | 0.99 | blue_chip | — |
-| AAPLx | AAPL | 345.87 | 346.2217 | +0.10% | 0.99 | blue_chip | — |
-| TSLAx | TSLA | 410.65 | 411.0397 | +0.10% | 0.999 | blue_chip | — |
-| HOODx | HOOD | 69.06 | 69.1206 | +0.09% | 0.999 | blue_chip | — |
-| QQQx | QQQ | 654.41 | 654.108 | -0.05% | 0.99 | blue_chip | — |
-| GOOGLx | GOOGL | 285.39 | 285.317 | -0.03% | 0.999 | blue_chip | — |
+| MSTRx | MSTR | 64.4 | 60.3221 | -6.33% | 0.99 | broken | peg_break, off_hours_drift |
+| CRCLx | CRCL | 44.7 | 42.7399 | -4.38% | 0.999 | broken | peg_break, off_hours_drift |
+| COINx | COIN | 91.32 | 87.8564 | -3.79% | 0.999 | broken | peg_break, off_hours_drift |
+| NVDAx | NVDA | 138.81 | 134.1712 | -3.34% | 0.999 | broken | peg_break, off_hours_drift |
+| HOODx | HOOD | 69.06 | 67.4351 | -2.35% | 0.999 | mid | off_hours_drift |
+| SPCXx | SPCX | 132.01 | 130.4565 | -1.18% | 0.999 | mid | off_hours_drift |
+| GOOGLx | GOOGL | 285.39 | 282.3328 | -1.07% | 0.999 | mid | off_hours_drift |
+| AMZNx | AMZN | 254.52 | 252.5846 | -0.76% | 0.999 | mid | — |
+| TSLAx | TSLA | 410.65 | 407.7463 | -0.71% | 0.999 | mid | — |
+| METAx | META | 625.7 | 621.5455 | -0.66% | 0.999 | mid | — |
+| QQQx | QQQ | 654.41 | 650.4299 | -0.61% | 0.99 | mid | — |
+| AAPLx | AAPL | 345.87 | 347.6908 | +0.53% | 0.999 | mid | — |
+| MSFTx | MSFT | 450 | 448.1926 | -0.40% | 0.99 | blue_chip | — |
+| SPYx | SPY | 728.08 | 725.6233 | -0.34% | 0.99 | blue_chip | — |
 
 ## Contexte liquidité (DefiLlama, live)
 
-- Mantle chain TVL : $57.1M
-- fluxion-network : $6.8M
-- merchant-moe : $9.3M
+- Mantle chain TVL : $54.0M
+- fluxion-network : $6.4M
+- merchant-moe : $8.1M
