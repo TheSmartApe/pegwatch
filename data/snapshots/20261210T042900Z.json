@@ -1,0 +1,199 @@
+{
+  "timestamp": "20261210T042900Z",
+  "session": "closed",
+  "mode": "focus",
+  "ref_source": "finnhub",
+  "summary": {
+    "session": "closed",
+    "n_total": 14,
+    "n_priced": 14,
+    "median_abs_premium": 0.736,
+    "n_blue_chip": 2,
+    "n_breaks": 1,
+    "n_thin_liquidity": 0,
+    "n_off_hours_drift": 5,
+    "biggest_premium": {
+      "symbol": "TSLAx",
+      "premium_pct": 0.602
+    },
+    "biggest_discount": {
+      "symbol": "MSTRx",
+      "premium_pct": -3.458
+    }
+  },
+  "liquidity": {
+    "mantle_tvl": 52358068.29877096,
+    "protocols": {
+      "fluxion-network": 6686277.26876,
+      "merchant-moe": 8497157
+    }
+  },
+  "rows": [
+    {
+      "symbol": "TSLAx",
+      "underlying": "TSLA",
+      "address": "0x8ad3c73f833d3f9a523ab01476625f269aeb7cf0",
+      "nav": 349.02,
+      "onchain": 351.122,
+      "premium_pct": 0.602,
+      "confidence": 0.999,
+      "tier": "mid",
+      "flags": []
+    },
+    {
+      "symbol": "NVDAx",
+      "underlying": "NVDA",
+      "address": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+      "nav": 132.82,
+      "onchain": 133.3286,
+      "premium_pct": 0.383,
+      "confidence": 0.999,
+      "tier": "blue_chip",
+      "flags": []
+    },
+    {
+      "symbol": "AAPLx",
+      "underlying": "AAPL",
+      "address": "0x9d275685dc284c8eb1c79f6aba7a63dc75ec890a",
+      "nav": 352.27,
+      "onchain": 349.8627,
+      "premium_pct": -0.683,
+      "confidence": 0.999,
+      "tier": "mid",
+      "flags": []
+    },
+    {
+      "symbol": "GOOGLx",
+      "underlying": "GOOGL",
+      "address": "0xe92f673ca36c5e2efd2de7628f815f84807e803f",
+      "nav": 282.54,
+      "onchain": 281.9442,
+      "premium_pct": -0.211,
+      "confidence": 0.99,
+      "tier": "blue_chip",
+      "flags": []
+    },
+    {
+      "symbol": "METAx",
+      "underlying": "META",
+      "address": "0x96702be57cd9777f835117a809c7124fe4ec989a",
+      "nav": 651.17,
+      "onchain": 646.7891,
+      "premium_pct": -0.673,
+      "confidence": 0.99,
+      "tier": "mid",
+      "flags": []
+    },
+    {
+      "symbol": "MSFTx",
+      "underlying": "MSFT",
+      "address": "0x5621737f42dae558b81269fcb9e9e70c19aa6b35",
+      "nav": 457.89,
+      "onchain": 454.2766,
+      "premium_pct": -0.789,
+      "confidence": 0.99,
+      "tier": "mid",
+      "flags": []
+    },
+    {
+      "symbol": "AMZNx",
+      "underlying": "AMZN",
+      "address": "0x3557ba345b01efa20a1bddc61f573bfd87195081",
+      "nav": 257.55,
+      "onchain": 254.5533,
+      "premium_pct": -1.164,
+      "confidence": 0.99,
+      "tier": "mid",
+      "flags": [
+        "off_hours_drift"
+      ]
+    },
+    {
+      "symbol": "MSTRx",
+      "underlying": "MSTR",
+      "address": "0xae2f842ef90c0d5213259ab82639d5bbf649b08e",
+      "nav": 70.1,
+      "onchain": 67.6756,
+      "premium_pct": -3.458,
+      "confidence": 0.99,
+      "tier": "broken",
+      "flags": [
+        "peg_break",
+        "off_hours_drift"
+      ]
+    },
+    {
+      "symbol": "SPYx",
+      "underlying": "SPY",
+      "address": "0x90a2a4c76b5d8c0bc892a69ea28aa775a8f2dd48",
+      "nav": 724.75,
+      "onchain": 720.1707,
+      "premium_pct": -0.632,
+      "confidence": 0.99,
+      "tier": "mid",
+      "flags": []
+    },
+    {
+      "symbol": "QQQx",
+      "underlying": "QQQ",
+      "address": "0xa753a7395cae905cd615da0b82a53e0560f250af",
+      "nav": 653.69,
+      "onchain": 647.9439,
+      "premium_pct": -0.879,
+      "confidence": 0.99,
+      "tier": "mid",
+      "flags": []
+    },
+    {
+      "symbol": "SPCXx",
+      "underlying": "SPCX",
+      "address": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28",
+      "nav": 137.98,
+      "onchain": 137.1766,
+      "premium_pct": -0.582,
+      "confidence": 0.999,
+      "tier": "mid",
+      "flags": []
+    },
+    {
+      "symbol": "COINx",
+      "underlying": "COIN",
+      "address": "0x364f210f430ec2448fc68a49203040f6124096f0",
+      "nav": 107.39,
+      "onchain": 105.0138,
+      "premium_pct": -2.213,
+      "confidence": 0.999,
+      "tier": "mid",
+      "flags": [
+        "off_hours_drift"
+      ]
+    },
+    {
+      "symbol": "HOODx",
+      "underlying": "HOOD",
+      "address": "0xe1385fdd5ffb10081cd52c56584f25efa9084015",
+      "nav": 74.35,
+      "onchain": 73.0009,
+      "premium_pct": -1.814,
+      "confidence": 0.999,
+      "tier": "mid",
+      "flags": [
+        "off_hours_drift"
+      ]
+    },
+    {
+      "symbol": "CRCLx",
+      "underlying": "CRCL",
+      "address": "0xfebded1b0986a8ee107f5ab1a1c5a813491deceb",
+      "nav": 48.78,
+      "onchain": 48.0743,
+      "premium_pct": -1.447,
+      "confidence": 0.999,
+      "tier": "mid",
+      "flags": [
+        "off_hours_drift"
+      ]
+    }
+  ],
+  "interpretation": "2 blue chips tiennent un peg serré (liquidité profonde). 1 tokens cassent leur peg (>3%) — typiquement des noms peu liquides où un seul ordre déplace le prix. hors séance US, les tokens dérivent sur le sentiment plutôt que sur le sous-jacent. plus gros discount: MSTRx (-3.46%) — fenêtre d'arbitrage potentielle, à confirmer avec le volume avant de conclure. plus gros premium: TSLAx (+0.60%)."
+}
